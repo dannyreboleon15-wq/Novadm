@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
-  "notes": "- Nuevo tema claro con modo oscuro\n- Asistente Nova IA\n- Soporte para YouTube Music\n- Vista previa de videos integrada",
-  "downloadUrl": "https://github.com/dannyreboleon15-wq/Novadm/releases/download/v1.0.0/NovaDM.Setup.1.0.0.exe"
+  "version": "1.0.1",
+  "notes": "- Barra de progreso por partes estilo IDM (16x Turbo / 8 partes en video y audio)\n- Botones directos para abrir carpeta y borrar archivos (Papelera de reciclaje)\n- Nuevo Reparador de video a MP4 (rápido y profundo) con progreso real\n- Mejor soporte para videos incrustados (HLS/DASH) y corrección de carpeta Videos\n- Extensión de Chrome v2.2 disponible en los Assets del Release",
+  "downloadUrl": "PEGA_AQUI_EL_ENLACE_DEL_EXE"
 }
