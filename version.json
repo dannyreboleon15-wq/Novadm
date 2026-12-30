@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "notes": "- Soporte para Instagram, imágenes y formatos .7z / .aac\n- Pestañas e historial en NovaCat sin reinicios\n- Mejoras en detección de audio y videos editados",
-  "downloadUrl": "https://github.com/dannyreboleon15-wq/Novadm/releases/download/v1.2.0/NovaDM.Setup.1.2.0.exe"
+  "version": "1.3.5",
+  "notes": "- Interfaz estilo IDM renovada con menús desplegables, efecto Focus-Blur y tabla sin parpadeo\n- NovaCat profesional: detección automática de videos en 1 clic, pantallas de error (sin internet / enlace mal escrito), favoritos, zoom y buscar (Ctrl+F)\n- Colas, limitador de velocidad, lotes, playlists, subtítulos y mini-ventana con 3 pestañas\n- Estudio mejorado (inspección FFmpeg, compresión ligera, extraer MP3, silenciar y rescate por fragmentos)\n- Botón para actualizar yt-dlp en 1 clic y extensión v2.3 con popup propio incluida en el instalador",
+  "downloadUrl": "https://github.com/dannyreboleon15-wq/Novadm/releases/download/v1.3.5/NovaDM.Setup.1.3.5.exe"
 }
