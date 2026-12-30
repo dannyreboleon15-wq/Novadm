@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "notes": "- Interfaz cristal difuminado, splash animado y menú desplegable de categorías\n- Nuevo Estudio de Video: vista previa, recorte rápido y Rescate por fragmentos\n- Nuevo navegador integrado NovaCat (Beta) con escudo bloqueador de anuncios\n- Monitor de espacio en disco y limpiador de archivos temporales\n- Asistente Nova IA ampliado e inicio automático con Windows por defecto",
-  "downloadUrl": "https://github.com/dannyreboleon15-wq/Novadm/releases/download/1.1.0/NovaDM.Setup.1.1.0.exe"
+  "version": "1.2.0",
+  "notes": "- Soporte para Instagram, imágenes y formatos .7z / .aac\n- Pestañas e historial en NovaCat sin reinicios\n- Mejoras en detección de audio y videos editados",
+  "downloadUrl": "https://github.com/dannyreboleon15-wq/Novadm/releases/download/v1.2.0/NovaDM.Setup.1.2.0.exe"
 }
